@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="author" content="Mahmoud Hatem">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Sign Up | Exclusive</title>
+
+        <!-- Render All Elements Normally -->
+        <link rel="stylesheet" href="CSS/normalize.css">
+
+        <!-- Font Awesome Library -->
+        <link rel="stylesheet" href="CSS/all.min.css">
+
+        <!-- Main File CSS Style -->
+        <link rel="stylesheet" href="CSS/home.css">
+    </head>
+    <body>
+        <!-- Start Head Header -->
+        <div class="head-header">
+            <div class="container">
+                <div class="summer-sale">
+                    <p>Summer Sale For All Swim Suits And Free Express Delivery-OFF 50%!</p>
+                    <a href="home.html">ShopNow</a>
+                </div>
+
+                <span class="language">English</span>
+            </div>
+        </div>
+        <!-- End Head Header -->
+
+        <!-- Start Header -->
+        <div class="header">
+            <div class="container">
+                <h2 class="logo">Exclusive</h2>
+
+                <div class="links">
+
+                    <i class="fa-solid fa-bars toggle-menu"></i>
+
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a class="active" href="#">Sign Up</a></li>
+                    </ul>
+                </div>
+
+                <div class="search">
+                    <form action="">
+                        <input type="search" placeholder="What are you looking for?">
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <script>
+            let toggleMenu = document.querySelector(".toggle-menu");
+            let menu = document.querySelector(".links ul");
+
+            toggleMenu.addEventListener("click", function () {
+                menu.classList.toggle("show");
+            });
+        </script>
+        <!-- End Header -->
+
+        <!-- Start Hero Section -->
+        <div class="hero-signup">
+            <div class="image">
+                <img src="Images/signUpImgs/sign-image.png" alt="Sign Up image">
+            </div>
+
+            <div class="content">
+                <h1>Create an account</h1>
+                <p>Enter your details below</p>
+
+                <form action="">
+                    <input class="input" type="text" placeholder="Name" name="userName" required>
+                    <input class="input" type="text" placeholder="Email or Phone Number" name="mailOrPhone" required>
+                    <input class="input" type="password" placeholder="Password" name="password" required>
+
+                    <input type="submit" value="Create Account">
+                </form>
+
+                <a href="https://www.google.come" target="_blank">Sign up with Google</a>
+
+                <div class="logIn">
+                    <p>Already have account?</p>
+                    <a href="signIn.html">Log in</a>
+                </div>
+            </div>
+        </div>
+        <!-- End Hero Section -->
+
+        <!-- Start Footer -->
+        <div class="footer">
+            <div class="container">
+                <div class="box box-exclusive">
+                    <h3>Exclusive</h3>
+                    <h3>Subscribe</h3>
+
+                    <form action="">
+                        <label>Get 10% off your first order</label>
+                        <input type="email" placeholder="Enter your email" name="mail">
+                        <i class="fa-regular fa-paper-plane send"></i>
+                    </form>
+                </div>
+
+                <div class="box box-support">
+                    <h3 class="title">Support</h3>
+                    <ul>
+                        <li>16 asmail saper Maadii _ Cairo, Egypt</li>
+                        <li>exclusive@gmail.com</li>
+                        <li>+201022485441</li>
+                    </ul>
+                </div>
+
+                <div class="box box-account">
+                    <h3 class="title">Account</h3>
+                    <ul>
+                        <li><a href="home.html">My Account</a></li>
+                        <li><a href="#">login / Register</a></li>
+                        <li><a href="cart.html">Cart</a></li>
+                        <li><a href="error.html">Wishlist</a></li>
+                        <li><a href="home.html#explore-pro">Shop</a></li>
+                    </ul>
+                </div>
+
+                <div class="box box-quick">
+                    <h3 class="title">Quick Link</h3>
+                    <ul>
+                        <li><a href="error.html">Privacy Policy</a></li>
+                        <li><a href="error.html">Terms Of Use</a></li>
+                        <li><a href="error.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="box box-download">
+                    <h3 class="title">Download App</h3>
+                    <p>save $3 with App New User Only</p>
+
+                    <div class="content">
+                        <img src="Images/footerImgs/qr-code-linkedIn.jpeg" alt="Image">
+
+                        <div class="text">
+                            <div class="google">
+                                <i class="fa-brands fa-google-play"></i>
+
+                                <div class="info">
+                                    <p>Git it on</p>
+                                    <h3>Google Play</h3>
+                                </div>
+                            </div>
+                            <div class="apple">
+                                <i class="fa-brands fa-apple"></i>
+
+                                <div class="info">
+                                    <p>Download on the</p>
+                                    <h3>App Store</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social">
+                        <a href="https://www.facebook.com/share/1C7rSQ4Mh7/" class="facebook" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/mahmoudhatem691?igsi=eGh1MGF3YzByZTJu" class="twitter" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/mahmoudhatem691?igsi=eGh1MGF3YzByZTJu" class="insta" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/mahmoud-hatem-ai/" class="linkedin" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <p>&copy; Copyright Mahmoud Hatem 2026. All right reserved</p>
+        </div>
+        <!-- End Footer -->
+    </body>
+</html>

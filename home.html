@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="author" content="Mahmoud Hatem">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Home | Exclusive</title>
+
+        <!-- Render All Elements Normally -->
+        <link rel="stylesheet" href="CSS/normalize.css">
+
+        <!-- Font Awesome Library -->
+        <link rel="stylesheet" href="CSS/all.min.css">
+
+        <!-- Main File CSS Style -->
+        <link rel="stylesheet" href="CSS/home.css">
+    </head>
+    <body>
+        <!-- Start Head Header -->
+        <div class="head-header">
+            <div class="container">
+                <div class="summer-sale">
+                    <p>Summer Sale For All Swim Suits And Free Express Delivery-OFF 50%!</p>
+                    <a href="#">ShopNow</a>
+                </div>
+
+                <span class="language">English</span>
+            </div>
+        </div>
+        <!-- End Head Header -->
+
+        <!-- Start Header -->
+        <div class="header">
+            <div class="container">
+                <h2 class="logo">Exclusive</h2>
+
+                <div class="links">
+
+                    <i class="fa-solid fa-bars toggle-menu"></i>
+
+                    <ul>
+                        <li><a class="active" href="#">Home</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="signUp.html">Sign Up</a></li>
+                    </ul>
+                </div>
+
+                <div class="search">
+                    <form action="">
+                        <input type="search" placeholder="What are you looking for?">
+                    </form>
+                    <i class="fa-regular fa-heart"></i>
+                    <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>           
+                </div>
+            </div>
+        </div>
+        
+        <script>
+            let toggleMenu = document.querySelector(".toggle-menu");
+            let menu = document.querySelector(".links ul");
+
+            toggleMenu.addEventListener("click", function () {
+                menu.classList.toggle("show");
+            });
+        </script>
+        <!-- End Header -->
+
+
+        <!-- Start Hero Section -->
+        <div class="hero-section">
+            <div class="container">
+                <div class="sidebar">
+                    <ul>
+                        <li><a href="#arrival">Woman's Fashion</a></li>
+                        <li><a href="#explore-pro">Men's Fashion</a></li>
+                        <li><a href="#explore-pro">Electronics</a></li>
+                        <li><a href="#explore-pro">Home & Lifestyle</a></li>
+                        <li><a href="#explore-pro">Medicine</a></li>
+                        <li><a href="#explore-pro">Sports & Outdoor</a></li>
+                        <li><a href="#explore-pro">Baby's & Toys</a></li>
+                        <li><a href="#explore-pro">Groceries & Pets </a></li>
+                        <li><a href="#explore-pro">Health & Beauty</a></li>
+                    </ul>
+                </div>
+
+                <div class="content">
+                    <div class="info">
+                        <div class="logo-image">
+                            <img src="Images/heroSectionImgs/Apple_logo.png" alt="Apple Logo">
+                            <span>iphone 14 Series</span>
+                        </div>
+                        <h1 class="title">
+                            Up to 10% Off Voucher
+                        </h1>
+                        <div class="shop">
+                            <a href="#explore-pro">shop Now</a>
+                            <i class="fa-solid fa-arrow-right arrow"></i>
+                        </div>
+
+                        <div class="circle">
+                            <span></span>
+                            <span></span>
+                            <span class="active"></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+
+                    <div class="iphone">
+                        <img src="Images/heroSectionImgs/hero_endframe.png" alt="Iphone 14 Image">
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <!-- End Hero Section -->
+        
+        <!-- Start Flash Sales -->
+        <div class="flash-sales">
+            <div class="container">
+                <p class="secondry-heading">Today's</p>
+                <div class="heading">
+                    <h2 class="main-heading">Flash Sales</h2>
+
+                    <div class="time">
+                        <div class="unit">
+                            <span>Days</span>
+                            <p>03</p>
+                        </div>
+                        <div class="unit">
+                            <span>Hours</span>
+                            <p>23</p>
+                        </div>
+                        <div class="unit">
+                            <span>Minutes</span>
+                            <p>19</p>
+                        </div>
+                        <div class="unit">
+                            <span>Seconds</span>
+                            <p>56</p>
+                        </div>
+                    </div>
+
+                    <div class="arrows">
+                        <i class="fa-solid fa-arrow-left"></i>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </div>
+
+                <div class="cards">
+                    <div class="card">
+                        <div class="image">
+                            <img src="Images/flashImgs/Havit-image.png" alt="Image">
+                            <a href="cart.html">Add To Cart</a>
+                        </div>
+                        <div class="info">
+                            <h4>HAVIT HV-G92 Gamepad</h4>
+                            <p class="price">$120 <span><del>$160</del></span></p>
+                            <div class="rate">
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <p>(88)</p>
+                            </div>
+                            <p class="discount">-40%</p>
+                            <div class="icons">
+                                <img src="Images/flashImgs/Fill Heart.svg">
+                                <img src="Images/flashImgs/Fill Eye.png" alt="image">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="image">
+                            <img src="Images/flashImgs/keyboardImg.png" alt="Keyboard Image">
+                            <a href="cart.html">Add To Cart</a>
+                        </div>
+                        <div class="info">
+                            <h4>Ak-900 Wired Keyboard</h4>
+                            <p class="price">$960 <span><del>$1160</del></span></p>
+                            <div class="rate">
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star "></i>
+                                <p>(75)</p>
+                            </div>
+                            <p class="discount">-35%</p>
+                            <div class="icons">
+                                <img src="Images/flashImgs/Fill Heart.svg">
+                                <img src="Images/flashImgs/Fill Eye.png" alt="image">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="image">
+                            <img src="Images/flashImgs/menitor.jpg" alt="Monitor Image">
+                            <a href="cart.html">Add To Cart</a>
+                        </div>
+                        <div class="info">
+                            <h4>IPS LCD Gamming Monitor</h4>
+                            <p class="price">$370 <span><del>$400</del></span></p>
+                            <div class="rate">
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <p>(99)</p>
+                            </div>
+                            <p class="discount">-40%</p>
+                            <div class="icons">
+                                <img src="Images/flashImgs/Fill Heart.svg">
+                                <img src="Images/flashImgs/Fill Eye.png" alt="image">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="image">
+                            <img src="Images/flashImgs/comfortChair.jpg" alt="Chair Image">
+                            <a href="cart.html">Add To Cart</a>
+                        </div>
+                        <div class="info">
+                            <h4>S-Series Comfort Chair</h4>
+                            <p class="price">$370 <span><del>$600</del></span></p>
+                            <div class="rate">
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star "></i>
+                                <i class="fa-solid fa-star "></i>
+                                <p>(70)</p>
+                            </div>
+                            <p class="discount">-25%</p>
+                            <div class="icons">
+                                <img src="Images/flashImgs/Fill Heart.svg">
+                                <img src="Images/flashImgs/Fill Eye.png" alt="image">
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <a href="#explore-pro" class="view-all">View All Products</a>
+            </div>
+        </div>
+        <!-- End Flash Sales -->
+
+        <!-- Start Browse By Category -->
+        <div class="category">
+            <div class="container">
+                <p class="secondry-heading">Categories</p>
+                <div class="heading">
+                    <h2 class="title">Browse By Category</h2>
+                    <div class="arrows">
+                        <i class="fa-solid fa-arrow-left arrow"></i>
+                        <i class="fa-solid fa-arrow-right arrow"></i>
+                    </div>
+                </div>
+
+                <div class="content">
+                    <div class="box">
+                        <i class="fa-solid fa-mobile-screen"></i>
+                        <p>Phones</p>
+                    </div>
+                    <div class="box">
+                        <i class="fa-solid fa-computer"></i>
+                        <p>Computers</p>
+                    </div>
+                    <div class="box">
+                        <i class="fa-regular fa-clock"></i>
+                        <p>Clock</p>
+                    </div>
+                    <div class="box">
+                        <i class="fa-regular fa-camera"></i>
+                        <p>Camera</p>
+                    </div>
+                    <div class="box">
+                        <i class="fa-regular fa-headphones"></i>
+                        <p>HeadPhones</p>
+                    </div>
+                    <div class="box">
+                        <i class="fa-solid fa-gamepad"></i>
+                        <p>Gaming</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Browse By category -->
+
+        <!-- Start Best Selling Products -->
+        <div class="best-products">
+            <div class="container">
+                <p class="secondry-heading">This Month</p>
+                <div class="heading">
+                    <h2 class="title">Best Selling Products</h2>
+                    <a href="#explore-pro">View All</a>
+                </div>
+
+                <div class="cards">
+                    <div class="card">
+                        <div class="image">
+                            <img src="Images/bestProductsImgs/jang-wonyoung-3840x2160-23089.jpg" alt="Jackt Image">
+                            <a href="error.html">Add To Cart</a>
+                        </div>
+                        <div class="info">
+                            <h4>The Assian Jackt</h4>
+                            <p class="price">$260 <span><del>$360</del></span></p>
+                            <div class="rate">
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <p>(65)</p>
+                            </div>
+                            <div class="icons">
+                                <img src="Images/flashImgs/Fill Heart.svg">
+                                <img src="Images/flashImgs/Fill Eye.png" alt="image">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="image">
+                            <img src="Images/bestProductsImgs/Gucci-bag.jpg" alt="Gucci Bag Image">
+                            <a href="error.html">Add To Cart</a>
+                        </div>
+                        <div class="info">
+                            <h4>Gucci duffle bag</h4>
+                            <p class="price">$960 <span><del>$1160</del></span></p>
+                            <div class="rate">
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star "></i>
+                                <i class="fa-solid fa-star "></i>
+                                <p>(65)</p>
+                            </div>
+                            <div class="icons">
+                                <img src="Images/flashImgs/Fill Heart.svg">
+                                <img src="Images/flashImgs/Fill Eye.png" alt="image">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="image">
+                            <img src="Images/bestProductsImgs/speaker.jpg" alt="Speaker Image">
+                            <a href="error.html">Add To Cart</a>
+                        </div>
+                        <div class="info">
+                            <h4>RGB liquid CPU Cooler</h4>
+                            <p class="price">$160 <span><del>$170</del></span></p>
+                            <div class="rate">
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <p>(65)</p>
+                            </div>
+                            <div class="icons">
+                                <img src="Images/flashImgs/Fill Heart.svg">
+                                <img src="Images/flashImgs/Fill Eye.png" alt="image">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="image">
+                            <img src="Images/bestProductsImgs/shelf.jpg" alt="Books shelf Image">
+                            <a href="error.html">Add To Cart</a>
+                        </div>
+                        <div class="info">
+                            <h4>Small Bookshelf</h4>
+                            <p class="price">$360</p>
+                            <div class="rate">
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <p>(90)</p>
+                            </div>
+                            <div class="icons">
+                                <img src="Images/flashImgs/Fill Heart.svg">
+                                <img src="Images/flashImgs/Fill Eye.png" alt="image">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Best Selling Products -->
+
+        <!-- Start Music Experience -->
+        <div class="music-experience">
+            <div class="container">
+                <div class="content">
+                    <p>Categories</p>
+                    <h2>Enhance Your Music Experience</h2>
+                    <div class="time">
+                        <div class="unit">
+                            <p>23</p>
+                            <p>Hours</p>
+                        </div>
+                        <div class="unit">
+                            <p>05</p>
+                            <p>Days</p>
+                        </div>
+                        <div class="unit">
+                            <p>59</p>
+                            <p>Minutes</p>
+                        </div>
+                        <div class="unit">
+                            <p>35</p>
+                            <p>Seconds</p>
+                        </div>
+                    </div>
+                    <a class="btn" href="cart.html">Buy Now!</a>
+                </div>
+                <div class="image">
+                    <img src="Images/musicExperienceImgs/JBL_BOOMBOX_2_HERO_020_x1 (1) 1.png" alt="Hand Music">
+                </div>
+            </div>
+        </div>
+        <!-- End Music Experience -->
+
+        <!-- Start Explore Our Products -->
+        <div id="explore-pro" class="explore-product">
+            <div class="container">
+                <p class="secondry-heading">Our Products</p>
+                <div class="heading">
+                    <h2 class="title">Explore Our Products</h2>
+                    <div class="arrows">
+                        <i class="fa-solid fa-arrow-left arrow"></i>
+                        <i class="fa-solid fa-arrow-right arrow"></i>
+                    </div>
+                </div>
+
+                <div class="cards">
+                    <div class="card">
+                        <div class="image">
+                            <img src="Images/exploreProductImgs/dry-food.jpg" alt="Dry Food Image">
+                            <a href="cart.html">Add To Cart</a>
+                        </div>
+
+                        <h4 class="title">Breed Dry Dog Food</h4>
+                        <div class="info">
+                            <p class="price">$100</p>
+                            <div class="rate">
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>                                
+                            </div>
+                            <p>(35)</p>
+                        </div>
+                        <div class="icons">
+                            <img src="Images/flashImgs/Fill Heart.svg">
+                            <img src="Images/flashImgs/Fill Eye.png" alt="image">
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="image">
+                            <img src="Images/exploreProductImgs/canonCamera.jpg" alt="Canon Camera Image">
+                            <a href="cart.html">Add To Cart</a>
+                        </div>
+
+                        <h4 class="title">CANON EOS DSLR Camera</h4>
+                        <div class="info">
+                            <p class="price">$360</p>
+                            <div class="rate">
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star "></i>                                
+                            </div>
+                            <p>(95)</p>
+                        </div>
+                        <div class="icons">
+                            <img src="Images/flashImgs/Fill Heart.svg">
+                            <img src="Images/flashImgs/Fill Eye.png" alt="image">
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="image">
+                            <img src="Images/exploreProductImgs/AsusLabtopGaming.jpg" alt="ASUS Gaming Labtop Image">
+                            <a href="cart.html">Add To Cart</a>
+                        </div>
+
+                        <h4 class="title">ASUS FHD Gaming Laptop</h4>
+                        <div class="info">
+                            <p class="price">$700</p>
+                            <div class="rate">
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>                                
+                            </div>
+                            <p>(325)</p>
+                        </div>
+                        <div class="icons">
+                            <img src="Images/flashImgs/Fill Heart.svg">
+                            <img src="Images/flashImgs/Fill Eye.png" alt="image">
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="image">
+                            <img src="Images/exploreProductImgs/culology-product.jpg" alt="Curology Set">
+                            <a href="cart.html">Add To Cart</a>
+                        </div>
+
+                        <h4 class="title">Curology Product Set</h4>
+                        <div class="info">
+                            <p class="price">$500</p>
+                            <div class="rate">
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star "></i>                                
+                            </div>
+                            <p>(145)</p>
+                        </div>
+                        <div class="icons">
+                            <img src="Images/flashImgs/Fill Heart.svg">
+                            <img src="Images/flashImgs/Fill Eye.png" alt="image">
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="image">
+                            <img src="Images/exploreProductImgs/kidsCar.jpg" alt="Kids Car Image">
+                            <a href="cart.html">Add To Cart</a>
+                        </div>
+
+                        <h4 class="title">Kids Electric Car</h4>
+                        <div class="info">
+                            <p class="price">$960</p>
+                            <div class="rate">
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star "></i>
+                                <i class="fa-solid fa-star "></i>                                
+                            </div>
+                            <p>(65)</p>
+                        </div>
+                        <div class="icons">
+                            <img src="Images/flashImgs/Fill Heart.svg">
+                            <img src="Images/flashImgs/Fill Eye.png" alt="image">
+                        </div>
+                        <p class="new">New</p>
+                        <p class="circle"></p>
+                    </div>
+                    <div class="card">
+                        <div class="image">
+                            <img src="Images/exploreProductImgs/starsFootbal.jpg" alt="Stars Football Image">
+                            <a href="cart.html">Add To Cart</a>
+                        </div>
+
+                        <h4 class="title">Jr.Zoom Soccer Cleats</h4>
+                        <div class="info">
+                            <p class="price">$1160</p>
+                            <div class="rate">
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>                                
+                            </div>
+                            <p>(35)</p>
+                        </div>
+                        <div class="icons">
+                            <img src="Images/flashImgs/Fill Heart.svg">
+                            <img src="Images/flashImgs/Fill Eye.png" alt="image">
+                        </div>
+                        <p class="circle y-circle"></p>
+                    </div>
+                    <div class="card">
+                        <div class="image">
+                            <img src="Images/exploreProductImgs/gamePad.jpg" alt="GamePad Image">
+                            <a href="cart.html">Add To Cart</a>
+                        </div>
+
+                        <h4 class="title">GP11 Shooter USB Gamepad</h4>
+                        <div class="info">
+                            <p class="price">$660</p>
+                            <div class="rate">
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star "></i>                                
+                            </div>
+                            <p>(35)</p>
+                        </div>
+                        <div class="icons">
+                            <img src="Images/flashImgs/Fill Heart.svg">
+                            <img src="Images/flashImgs/Fill Eye.png" alt="image">
+                        </div>
+                        <p class="new">New</p>
+                        <p class="circle b-circle"></p>
+                    </div>
+                    <div class="card">
+                        <div class="image">
+                            <img src="Images/exploreProductImgs/jacket.jpg" alt="Satin Jacket Image">
+                            <a href="cart.html">Add To Cart</a>
+                        </div>
+
+                        <h4 class="title">Quilted Satin Jacket</h4>
+                        <div class="info">
+                            <p class="price">$520</p>
+                            <div class="rate">
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>
+                                <i class="fa-solid fa-star active"></i>                                
+                            </div>
+                            <p>(72)</p>
+                        </div>
+                        <div class="icons">
+                            <img src="Images/flashImgs/Fill Heart.svg">
+                            <img src="Images/flashImgs/Fill Eye.png" alt="image">
+                        </div>
+                        <p class="circle b-circle"></p>
+                    </div>
+                </div>
+
+                <a class="view-all" href="error.html">View All Products</a>
+            </div>
+        </div>
+        <!-- End Explore Our Products -->
+
+        <!-- Start New Arrival -->
+        <div id="arrival" class="new-arrival">
+            <div class="container">
+                <p class="secondry-heading">Featured</p>
+                <h2 class="main-heading">New Arrival</h2>
+
+                <div class="content">
+                    <div class="play-station">
+                        <h3 class="title">PlayStation 5</h3>
+                        <p>Black and white version of the PS5 coming out on sale.</p>
+                        <a href="error.html">Shop Now</a>
+                    </div>
+                    <div class="products">
+                        <div class="women-collection">
+                            <h3 class="title">Women's Collections</h3>
+                            <p>Featured Woman Collections that give you another vibe.</p>
+                            <a href="error.html">Shop Now</a>
+                        </div>
+                        <div class="speakers">
+                            <h3 class="title">Speakers</h3>
+                            <p>Amazon wireless speakers</p>
+                            <a href="error.html">Shop Now</a>
+                        </div>
+                        <div class="perfume">
+                            <h3 class="title">Perfume</h3>
+                            <p>Guccl intense oud edp</p>
+                            <a href="error.html">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- End New Arrival-->
+
+        <!-- Start Services Section -->
+        <div class="services-section">
+            <div class="container">
+                <div class="box">
+                    <i class="fa-solid fa-truck-fast"></i>
+                    <h3>Free and fast delivery</h3>
+                    <p>Free delivery for all orders over $140</p>
+                </div>
+                <div class="box">
+                    <i class="fa-solid fa-headset"></i>
+                    <h3>24/7 Customer Service</h3>
+                    <p>Friendly 24/7 customer support</p>
+                </div>
+                <div class="box">
+                    <i class="fa-solid fa-money-check"></i>
+                    <h3>Money back guarantee</h3>
+                    <p>We return money within 30 days</p>
+                </div>
+            </div>
+        </div>
+        <!-- End Services Section -->
+
+        <!-- Start Footer -->
+        <div class="footer">
+            <div class="container">
+                <div class="box box-exclusive">
+                    <h3>Exclusive</h3>
+                    <h3>Subscribe</h3>
+
+                    <form action="">
+                        <label>Get 10% off your first order</label>
+                        <input type="email" placeholder="Enter your email" name="mail">
+                        <i class="fa-regular fa-paper-plane send"></i>
+                    </form>
+                </div>
+
+                <div class="box box-support">
+                    <h3 class="title">Support</h3>
+                    <ul>
+                        <li>16 asmail saper Maadii _ Cairo, Egypt</li>
+                        <li>exclusive@gmail.com</li>
+                        <li>+201022485441</li>
+                    </ul>
+                </div>
+
+                <div class="box box-account">
+                    <h3 class="title">Account</h3>
+                    <ul>
+                        <li><a href="home.html">My Account</a></li>
+                        <li><a href="signUp.html">login / Register</a></li>
+                        <li><a href="cart.html">Cart</a></li>
+                        <li><a href="error.html">Wishlist</a></li>
+                        <li><a href="#explore-pro">Shop</a></li>
+                    </ul>
+                </div>
+
+                <div class="box box-quick">
+                    <h3 class="title">Quick Link</h3>
+                    <ul>
+                        <li><a href="error.html">Privacy Policy</a></li>
+                        <li><a href="error.html">Terms Of Use</a></li>
+                        <li><a href="error.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="box box-download">
+                    <h3 class="title">Download App</h3>
+                    <p>save $3 with App New User Only</p>
+
+                    <div class="content">
+                        <img src="Images/footerImgs/qr-code-linkedIn.jpeg" alt="Image">
+
+                        <div class="text">
+                            <div class="google">
+                                <i class="fa-brands fa-google-play"></i>
+
+                                <div class="info">
+                                    <p>Git it on</p>
+                                    <h3>Google Play</h3>
+                                </div>
+                            </div>
+                            <div class="apple">
+                                <i class="fa-brands fa-apple"></i>
+
+                                <div class="info">
+                                    <p>Download on the</p>
+                                    <h3>App Store</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social">
+                        <a href="https://www.facebook.com/share/1C7rSQ4Mh7/" class="facebook" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/mahmoudhatem691?igsi=eGh1MGF3YzByZTJu" class="twitter" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/mahmoudhatem691?igsi=eGh1MGF3YzByZTJu" class="insta" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/mahmoud-hatem-ai/" class="linkedin" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <p>&copy; Copyright Mahmoud Hatem 2026. All right reserved</p>
+        </div>
+        <!-- End Footer -->
+    </body>
+</html>
